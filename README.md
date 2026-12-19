@@ -1,24 +1,29 @@
 <div align="center">
-  
+
 # Hi, I'm Xinyang 👋
 
-**Software Engineer · Applied ML**
+**Software Engineer · Applied AI & ML Systems**
 
 📍 Zürich · 🎓 ETH Zürich MSc · 🏢 Miltenyi Biotec
 
-I build AI applications with Python and React.
+I build AI systems that complete real tasks reliably and run efficiently on GPUs.
 
 [🌐 Website](https://xinyangwuethz.github.io/) · [✍️ Notes](https://xinyangwuethz.github.io/notes/) · [💼 LinkedIn](https://www.linkedin.com/in/xinyangwu) · [📫 Email](mailto:xinyangwuethz@gmail.com)
 
 </div>
 
+### 🔭 Focus
+
+- **Reliable AI systems** · LLM evaluation, scoped agents, retrieval, agent security.
+- **Efficient ML systems** · LLM post-training and vLLM serving on GH200.
+
 ### 🚀 Projects
 
-- 📚 **[citechunk](https://github.com/XinyangWuEthz/citechunk)** · Citation-ready chunks for RAG.
+- 🧪 **[hiring-audit-results](https://xinyangwuethz.github.io/hiring-audit-results/)** · SFT, DPO and GRPO on a 9B model, served with vLLM. NVIDIA GTC 2027 poster.
+- 🛡️ **[Prompt-injection study](https://xinyangwuethz.github.io/notes/read-only-assistant-still-leaks/)** · A read-only assistant that still leaked data.
 - ⚖️ **[review-router](https://github.com/XinyangWuEthz/review-router)** · Review-queue experiments under fixed capacity.
-- 🛡️ **[abuse-signals](https://github.com/XinyangWuEthz/abuse-signals)** · SQL + ML detection on synthetic data.
-- 🧠 **[co-tracker-for-MRI](https://github.com/XinyangWuEthz/co-tracker-for-MRI)** · MRI tracking workflows built on Meta's CoTracker.
+- 📚 **[citechunk](https://github.com/XinyangWuEthz/citechunk)** · Citation-ready chunks for RAG.
 
 ### 💻 Stack
 
-`Python` · `FastAPI` · `SQL` · `TypeScript` · `React` · `PyTorch` · `Docker`
+`Python` · `PyTorch` · `vLLM` · `FastAPI` · `TypeScript` · `SQL` · `Docker`
