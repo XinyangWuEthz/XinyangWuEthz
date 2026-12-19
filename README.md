@@ -6,23 +6,27 @@
 
 📍 Zürich · 🎓 ETH Zürich MSc · 🏢 Miltenyi Biotec
 
-I build AI systems that complete real tasks reliably and run efficiently on GPUs.
+I build LLM assistants that help scientists check answers against lab records and documentation.
 
 [🌐 Website](https://xinyangwuethz.github.io/) · [✍️ Notes](https://xinyangwuethz.github.io/notes/) · [💼 LinkedIn](https://www.linkedin.com/in/xinyangwu) · [📫 Email](mailto:xinyangwuethz@gmail.com)
 
 </div>
 
-### 🔭 Focus
+### 🔭 What I work on
 
-- **Reliable AI systems** · LLM evaluation, scoped agents, retrieval, agent security.
-- **Efficient ML systems** · LLM post-training and vLLM serving on GH200.
+At work, I build Python services for retrieval and read-only tools. I’m especially interested in how to test whether an assistant used the right evidence.
 
-### 🚀 Projects
+- **[Retrieval for lab workflows](https://xinyangwuethz.github.io/notes/llm-gateway-observability/)** · How I separate product instructions from scientific background.
+- **[Testing a read-only assistant](https://xinyangwuethz.github.io/notes/read-only-assistant-still-leaks/)** · A local experiment showing how rendering a model response can expose data.
 
-- 🧪 **[hiring-audit-results](https://xinyangwuethz.github.io/hiring-audit-results/)** · SFT, DPO and GRPO on a 9B model, served with vLLM. NVIDIA GTC 2027 poster.
-- 🛡️ **[Prompt-injection study](https://xinyangwuethz.github.io/notes/read-only-assistant-still-leaks/)** · A read-only assistant that still leaked data.
-- ⚖️ **[review-router](https://github.com/XinyangWuEthz/review-router)** · Review-queue experiments under fixed capacity.
-- 📚 **[citechunk](https://github.com/XinyangWuEthz/citechunk)** · Citation-ready chunks for RAG.
+### 🧪 ML systems research
+
+In a [collaborative study on Qwen3.5-9B](https://xinyangwuethz.github.io/hiring-audit-results/), I designed post-training experiments and evaluation criteria. We also [benchmarked vLLM and multi-GPU training](https://github.com/Stereotypes-in-LLMs/hiring_bias_mitigation_at/blob/main/docs/ACCEL_BENCH.md) on GH200s. Poster submitted to NVIDIA GTC 2027.
+
+### 🛠️ Open source
+
+- **[citechunk](https://github.com/XinyangWuEthz/citechunk)** · Keep citations attached to document chunks for retrieval.
+- **[review-router](https://github.com/XinyangWuEthz/review-router)** · Compare queue policies when reviewers have a fixed amount of time.
 
 ### 💻 Stack
 
