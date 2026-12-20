@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="40" role="img" aria-label="Ski Atlas">
+  <style>
+    text { fill: #24292F; font: 12px ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace; letter-spacing: 1px; text-transform: uppercase }
+    rect { fill: #d8dee4 }
+    @media (max-width: 100px) {
+      text { font: 12px -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif; letter-spacing: 0; text-transform: none }
+    }
+    @media (max-width: 68px) { text { font-size: 10.5px } }
+    @media (prefers-color-scheme: dark) {
+      text { fill: #e6edf3 }
+      rect { fill: #343c46 }
+    }
+  </style>
+  <rect y="1" width="100%" height="1"/>
+  <text x="100%" y="28" dx="-14" text-anchor="end">Ski Atlas</text>
+  <circle cx="100%" cy="23.5" r="3.5" transform="translate(-4 0)" fill="#f0311a"/>
+</svg>
