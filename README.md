@@ -1,15 +1,5 @@
 <p>
-<a href="https://xinyangwuethz.github.io/" title="Open portfolio"><picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/xinyang-wu-phone-dark.png">
-  <source media="(max-width: 600px)" srcset="./assets/xinyang-wu-phone.png">
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/xinyang-wu-dark.png">
-  <img src="./assets/xinyang-wu.png" width="56%" alt="Xinyang Wu, software engineer in Zürich. Open portfolio.">
-</picture></a><a href="https://xinyangwuethz.github.io/ski/" title="Open Ski Atlas"><picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/saas-fee-phone-dark.png">
-  <source media="(max-width: 600px)" srcset="./assets/saas-fee-phone.png">
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/saas-fee-dark.png">
-  <img src="./assets/saas-fee.png" width="44%" alt="My ski tracks in Saas-Fee, Switzerland. Open Ski Atlas.">
-</picture></a>
+<a href="https://xinyangwuethz.github.io/" title="Open portfolio"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/xinyang-wu-phone-dark.png"><source media="(max-width: 600px)" srcset="./assets/xinyang-wu-phone.png"><source media="(prefers-color-scheme: dark)" srcset="./assets/xinyang-wu-dark.png"><img src="./assets/xinyang-wu.png" width="56%" alt="Xinyang Wu, software engineer in Zürich. Open portfolio."></picture></a><a href="https://xinyangwuethz.github.io/ski/" title="Open Ski Atlas"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/saas-fee-phone-dark.png"><source media="(max-width: 600px)" srcset="./assets/saas-fee-phone.png"><source media="(prefers-color-scheme: dark)" srcset="./assets/saas-fee-dark.png"><img src="./assets/saas-fee.png" width="44%" alt="My ski tracks in Saas-Fee, Switzerland. Open Ski Atlas."></picture></a>
 </p>
 
 I build **LLM assistants for scientists** at Miltenyi Biotec. I [test which sources](https://xinyangwuethz.github.io/notes/llm-gateway-observability/) the assistant can cite for each task.
