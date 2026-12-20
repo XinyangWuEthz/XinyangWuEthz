@@ -1,6 +1,6 @@
 # Xinyang Wu
 
-**Software Engineer, Applied AI & ML Systems**<br>
+**Software Engineer** · Applied AI & ML&nbsp;Systems<br>
 Zürich · ETH Zürich MSc
 
 I build LLM assistants for scientists at Miltenyi Biotec, where I work on retrieval, read-only tools and evaluation. I also maintain [citechunk](https://github.com/XinyangWuEthz/citechunk), a Python library that links document chunks back to their source sections.
